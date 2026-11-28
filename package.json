@@ -1,0 +1,44 @@
+{
+  "name": "@dice-roller/playground-share",
+  "version": "1.0.0-alpha.0",
+  "description": "Encode and decode RPG Dice Roller Playground share data.",
+  "author": "GreenImp Media <info@greenimp.co.uk> (https://greenimp.co.uk)",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dice-roller/playground-share.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dice-roller/playground-share/issues"
+  },
+  "homepage": "https://github.com/dice-roller/playground-share#readme",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:coverage": "npm run build && node --experimental-test-coverage --test tests/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
+}
