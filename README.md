@@ -1,3 +1,7 @@
+<p align="center">
+    <img src="https://assets.dice-roller.dev/logos/logo.svg" alt="RPG Dice Roller" width="200"/>
+</p>
+
 # RPG Dice Roller Playground Share
 
 A small, dependency-free TypeScript library for encoding and decoding [Dice Roller Playground](https://tools.dice-roller.dev/playground) share data. Works in modern browsers and Node.js 22 or newer with native Compression Streams.
